@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Naad Kazmi
 
-<!--
-**naadikazmi/naadikazmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I maintain [Tokyo Personal AI](https://github.com/naadikazmi/tokyo-personal-ai), an MIT-licensed, early-stage local-first assistant for Windows and the browser. I'm interested in practical AI tools, privacy-aware software, TypeScript, React Native, Electron, and game development.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Tokyo Personal AI](https://github.com/naadikazmi/tokyo-personal-ai)** — chat, local memories, notes, planning, and optional AI and cloud integrations. My current focus is dependable setup, safe local-device boundaries, regression tests, and useful documentation. [Roadmap](https://github.com/naadikazmi/tokyo-personal-ai/blob/main/ROADMAP.md) · [Maintenance update](https://github.com/naadikazmi/tokyo-personal-ai/pull/1)
+- **[Unreal](https://github.com/naadikazmi/Unreal)** — an early repository for future Unreal Engine development; not yet a playable game.
+
+## Contributing
+
+Focused bug reports, reproducible tests, accessibility fixes and documentation improvements are welcome. Read the [contribution guidelines](https://github.com/naadikazmi/tokyo-personal-ai/blob/main/CONTRIBUTING.md), [security policy](https://github.com/naadikazmi/tokyo-personal-ai/blob/main/SECURITY.md) and [open issues](https://github.com/naadikazmi/tokyo-personal-ai/issues).
+
+Tokyo is still early-stage; feedback from developers trying the local setup is especially useful.
